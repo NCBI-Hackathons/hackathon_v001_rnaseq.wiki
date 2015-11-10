@@ -1,11 +1,11 @@
-Welcome to the hackathon_v001_rnaseq wiki! 
+# Welcome to the hackathon_v001_rnaseq wiki! 
 
-About
+## About
 
-Usage
+## Usage
 
-Minimum system requirements
+## Minimum system requirements
 
-Pull requests policy
+## Pull requests policy
 
-Maintainers
+## Maintainers
